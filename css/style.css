@@ -1,0 +1,74 @@
+/* Hero image styling */
+.hero-img{
+	width:420px;
+	height:420px;
+	max-width:100%;
+	object-fit:cover;
+	border-radius:50%;
+	background:#0d6efd; /* blue ring color */
+	padding:18px; /* creates visible ring */
+	box-shadow:0 18px 40px rgba(0,0,0,0.45);
+	display:inline-block;
+}
+
+/* Newsletter input sizing */
+.news .form-control{
+	max-width:520px;
+}
+
+/* Small adjustments for large screens */
+@media(min-width:1200px){
+	.hero-img{ width:480px; height:480px; padding:22px }
+}
+@media(max-width:767px){
+	.hero-img{ width:220px; height:220px; padding:10px }
+}
+
+/* Hero section tweaks */
+.hero-section{ padding-top:110px; padding-bottom:40px; }
+.hero-content .lead{ color:#bfc8cc; max-width:560px; }
+.register-btn{ background:#0d6efd; color:#fff; border:0; padding:10px 18px; }
+.register-btn:hover{ background:#0b5ed7; color:#fff }
+.hero-section .hero-img{ margin-left:20px }
+
+@media(max-width:991px){
+	.hero-section{ padding-top:80px }
+	.hero-img{ margin-left:0; margin-top:10px }
+}
+
+/* Instructors section styling */
+.instructor-row{ }
+.instructor-card{ position:relative; border-radius:16px; overflow:visible; padding-top:70px; box-shadow:0 12px 35px rgba(0,0,0,0.08); }
+.instructor-card .card-body{ padding-top:40px; }
+.instructor-avatar{ width:120px; height:120px; object-fit:cover; border-radius:50%; border:10px solid #fff; box-shadow:0 12px 25px rgba(0,0,0,0.18); position:absolute; top:-60px; left:50%; transform:translateX(-50%); background:#fff }
+.instructor-card h3{ margin-top:28px; font-weight:700 }
+.instructor-card p{ color:#666 }
+
+/* Make the instructor area cards appear like tiles on the blue background */
+.bg-primary .instructor-card{ background:#fff }
+
+@media(max-width:767px){
+	.instructor-avatar{ width:90px; height:90px; top:-45px }
+}
+
+/* Boxes/cards styling */
+.box-card{ border-radius:8px; box-shadow:0 10px 30px rgba(0,0,0,0.12); min-height:230px; display:flex; align-items:center; }
+.box-card .card-body{ text-align:left; }
+
+/* React feature section styling to match reference */
+.react-section{ padding-top:60px; padding-bottom:60px; }
+.react-section h2{ color:#fff; font-weight:700; }
+.react-section .lead{ color:rgba(255,255,255,0.9); }
+.react-section .muted-paragraph{ color:rgba(255,255,255,0.8); line-height:1.8 }
+.react-graphic{ width:420px; max-width:100%; display:block; margin-left:auto; }
+
+@media(min-width:1200px){
+	.react-graphic{ width:520px }
+}
+
+@media(max-width:767px){
+	.react-graphic{ width:260px; margin:30px auto 0 }
+	.react-section .col-md-7, .react-section .col-md-5{ text-align:center }
+}
+
+

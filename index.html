@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Bootstrap Learning</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+            crossorigin="anonymous"
+        />
+        <link rel="stylesheet" href="css/style.css" />
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+        />
+    </head>
+    <body class="pt-5">
+        <nav class="navbar navbar-expand-lg bg-dark text-light navbar-dark p-3 fixed-top">
+            <div class="container">
+                <a href="#" class="navbar-brand">Heros World Tech</a>
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navmenu"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navmenu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-items">
+                            <a href="#learn" class="nav-link">What You'll Learn</a>
+                        </li>
+                        <li class="nav-items">
+                            <a href="#question" class="nav-link">Questions</a>
+                        </li>
+                        <li class="nav-items">
+                            <a href="#instructor" class="nav-link">Instructors</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Showcase Area -->
+        <section class="bg-dark text-light hero-section">
+            <div class="container py-5">
+                <div class="row align-items-center">
+                    <div class="col-md-7 text-center text-md-start hero-content">
+                        <h1 class="display-4">Become a <span class="text-warning">Web Developer</span></h1>
+                        <p class="lead py-3">Go from absolute Beginner to a paid professional, working on real life projects.</p>
+                        <a href="#learn" class="btn register-btn btn-lg">Register now!</a>
+                    </div>
+                    <div class="col-md-5 text-center mt-4 mt-md-0 position-relative">
+                        <img src="images/WhatsApp Image 2026-05-29 at 3.45.45 AM.png" alt="Instructor" class="hero-img img-fluid" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="bg-primary text-light p-5">
+            <div class="container">
+                <div class="d-md-flex justify-content-between align-items-center">
+                    <h3 class="w-50 w-md-100">Sign up for Newsletter</h3>
+                    <div class="input-group news">
+                        <input type="text" class="form-control" placeholder="Enter email" />
+                        <button class="btn btn-lg btn-dark">Send</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Boxes -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row text-center g-4">
+                    <div class="col-md">
+                        <div class="card bg-dark text-light box-card">
+                            <div class="card-body">
+                                <div class="h1"><i class="bi bi-laptop"></i></div>
+                                <h3 class="card-title">Virtual</h3>
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia quidem, explicabo totam nostrum assumenda consequuntur.</p>
+                                <button class="btn btn-primary">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md">
+                        <div class="card bg-secondary text-light box-card">
+                            <div class="card-body">
+                                <div class="h1"><i class="bi bi-briefcase"></i></div>
+                                <h3 class="card-title">Project based</h3>
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia quidem, explicabo totam nostrum assumenda consequuntur.</p>
+                                <button class="btn btn-primary">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md">
+                        <div class="card bg-dark text-light box-card">
+                            <div class="card-body">
+                                <div class="h1"><i class="bi bi-award"></i></div>
+                                <h3 class="card-title">Certificate</h3>
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia quidem, explicabo totam nostrum assumenda consequuntur.</p>
+                                <button class="btn btn-primary">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learn Section -->
+        <section class="py-5" id="learn">
+            <div class="container">
+                <div class="row justify-content-between align-items-center g-5">
+                    <div class="col-md">
+                        <img src="images/dev3.png" class="img-fluid w-100" alt="" />
+                    </div>
+                    <div class="col-md text-center text-md-start">
+                        <h2>Go from Zero to Hero</h2>
+                        <p class="lead">Transform your Skills from beginner to advanced with our comprehensive course designed for all levels</p>
+                        <p>whether you're just starting out or looking to deepen your expertise, our tailored programs provide hands-on learning experiences to help you succeed. with guidance from industry professionals, you'll build confidence and master the skills you need to thrive in your career.</p>
+                        <a href="#" class="btn btn-light"><i class="bi bi-chevron-right"></i>Read More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learn 2 Section (React feature) -->
+        <section class="py-5 bg-dark text-light react-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-7">
+                        <h2 class="py-2 display-6">Master ReactJS, NodeJS, ExpressJS, MongoDB and Next.JS</h2>
+                        <p class="lead text-muted mb-3">Become a full-stack developer with our comprehensive courses on ReactJS, NodeJS, ExpressJS, MongoDB and Next.JS</p>
+                        <p class="muted-paragraph">Learn to build responsive front-end applications with ReactJS, optimize your development with Nextjs, create powerful back-end services using NodeJS and expressJS and efficiently manage databases with mongoDB. Our hands-on course offer real-world projects and expert guidance to help you master modern web development technologies.</p>
+                        <a href="#" class="btn btn-light mt-3"> <i class="bi bi-chevron-right"></i> Read More</a>
+                    </div>
+                    <div class="col-md-5 text-center">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" class="react-graphic img-fluid" alt="React Graphic" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Frequently Asked Questions -->
+        <section id="question" class="py-5">
+            <div class="container">
+                <h2 class="text-center">Frequently Asked Questions</h2>
+                <div class="accordion accordion-flush" id="accordionFlushExample">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="flush-headingOne">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne">What's the duration for this course?</button>
+                        </h2>
+                        <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
+                            <div class="accordion-body">Lorem ipsum...</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="flush-headingTwo">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo">What will I be able to build?</button>
+                        </h2>
+                        <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample">
+                            <div class="accordion-body">Lorem ipsum...</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="flush-headingThree">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree">Is there certificate after training?</button>
+                        </h2>
+                        <div id="flush-collapseThree" class="accordion-collapse collapse" aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
+                            <div class="accordion-body">Lorem ipsum...</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="flush-headingFour">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFour">What pre-requisite do I need for this course?</button>
+                        </h2>
+                        <div id="flush-collapseFour" class="accordion-collapse collapse" aria-labelledby="flush-headingFour" data-bs-parent="#accordionFlushExample">
+                            <div class="accordion-body">Lorem ipsum...</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="flush-headingFive">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFive">What kind of support would I recieve during this course?</button>
+                        </h2>
+                        <div id="flush-collapseFive" class="accordion-collapse collapse" aria-labelledby="flush-headingFive" data-bs-parent="#accordionFlushExample">
+                            <div class="accordion-body">Lorem ipsum...</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Instructor Section -->
+        <section class="py-5 bg-primary text-light" id="instructor">
+            <div class="container">
+                <h2 class="text-center">Our Instructors</h2>
+                <p class="lead text-center">Our instructors are 5 stars rated with 5+ years working as dedicated web developers in the industry.</p>
+                <div class="row g-4 instructor-row justify-content-center">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card instructor-card text-dark bg-light">
+                            <div class="card-body text-center">
+                                <img src="images/1.jpg" class="instructor-avatar img-fluid" alt="Akong Oshea" />
+                                <h3 class="card-title mt-4">Jame Tommy</h3>
+                                <p class="small">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facilis autem, eaque unde itaque natus molestias.</p>
+                                <div class="social-icons mt-2">
+                                    <a href="#" class="bi bi-twitter mx-2 text-dark"></a>
+                                    <a href="#" class="bi bi-facebook mx-2 text-dark"></a>
+                                    <a href="#" class="bi bi-linkedin mx-2 text-dark"></a>
+                                    <a href="#" class="bi bi-instagram mx-2 text-dark"></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card instructor-card text-dark bg-light">
+                            <div class="card-body text-center">
+                                <img src="images/WhatsApp Image 2026-05-29 at 3.45.45 AM.png" class="instructor-avatar img-fluid" alt="Faith David" />
+                                <h3 class="card-title mt-4">Faith David</h3>
+                                <p class="small">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facilis autem, eaque unde itaque natus molestias.</p>
+                                <div class="social-icons mt-2">
+                                    <a href="#" class="bi bi-twitter mx-2 text-dark"></a>
+                                    <a href="#" class="bi bi-facebook mx-2 text-dark"></a>
+                                    <a href="#" class="bi bi-linkedin mx-2 text-dark"></a>
+                                    <a href="#" class="bi bi-instagram mx-2 text-dark"></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card instructor-card text-dark bg-light">
+                            <div class="card-body text-center">
+                                <img src="images/5.jpg" class="instructor-avatar img-fluid" alt="John James" />
+                                <h3 class="card-title mt-4">John James</h3>
+                                <p class="small">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facilis autem, eaque unde itaque natus molestias.</p>
+                                <div class="social-icons mt-2">
+                                    <a href="#" class="bi bi-twitter mx-2 text-dark"></a>
+                                    <a href="#" class="bi bi-facebook mx-2 text-dark"></a>
+                                    <a href="#" class="bi bi-linkedin mx-2 text-dark"></a>
+                                    <a href="#" class="bi bi-instagram mx-2 text-dark"></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card instructor-card text-dark bg-light">
+                            <div class="card-body text-center">
+                                <img src="images/9.jpg" class="instructor-avatar img-fluid" alt="Hannah Blaise" />
+                                <h3 class="card-title mt-4">Hannah Blaise</h3>
+                                <p class="small">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facilis autem, eaque unde itaque natus molestias.</p>
+                                <div class="social-icons mt-2">
+                                    <a href="#" class="bi bi-twitter mx-2 text-dark"></a>
+                                    <a href="#" class="bi bi-facebook mx-2 text-dark"></a>
+                                    <a href="#" class="bi bi-linkedin mx-2 text-dark"></a>
+                                    <a href="#" class="bi bi-instagram mx-2 text-dark"></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="p-5">
+            <div class="container">
+                <div class="row g-3 justify-content-between align-items-center">
+                    <div class="col-md">
+                        <h2 class="text-center">Contact Info</h2>
+                        <div class="list-group list-group-flush lead">
+                            <li class="list-group-item"><span class="fw-bold">Location:</span> Ikeja, Lagos State</li>
+                            <li class="list-group-item"><span class="fw-bold">Enrollment Phone:</span> 07088262602</li>
+                            <li class="list-group-item"><span class="fw-bold">Student Phone:</span> 07037865444</li>
+                            <li class="list-group-item"><span class="fw-bold">Student Email:</span> student@gmail.com</li>
+                        </div>
+                    </div>
+                    <div class="col-md text-center">
+                        <img src="images/contact.png" alt="" class="img-fluid" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <section class="bg-dark text-light py-5 position-relative">
+            <div class="container text-center">
+                <p>Copyright © 2024 Fullstack bootcamp</p>
+                <a href="#" class=" position-fixed bottom-0 end-0 p-5"> <i class="bi bi-arrow-up-circle h1 "></i> </a>
+            </div>
+        </section>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    </body>
+</html>
